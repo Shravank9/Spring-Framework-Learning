@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+	<!-- bean definitions here -->
+
+	<bean id="emp" class="com.shravan.modal.Employee">
+		 <constructor-arg value="Shravan Kumar"/>
+    <constructor-arg value="102"/>
+    <constructor-arg value="100000"/>
+    <constructor-arg value="Software Associate"/>
+    <constructor-arg ref="add"/>
+	</bean>
+
+	<bean id="add" class="com.shravan.modal.Address">
+		  <constructor-arg value="Hyderabad"/>
+    <constructor-arg value="500072"/>
+    <constructor-arg value="Telangana"/>
+    <constructor-arg value="Medchal"/>
+	</bean>
+
+</beans>
