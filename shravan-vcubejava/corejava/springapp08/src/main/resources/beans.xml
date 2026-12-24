@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+	<!-- bean definitions here -->
+	<bean id="m" class="com.shravan.modal.Laptop">
+	<property name="brand" value="Lenovo"></property>
+	<property name="model" value="SLim 3"></property>
+	<property name="price" value="120000"></property>
+	<property name="name" value="IdeaPad"></property>
+	
+	</bean>
+</beans>
