@@ -48,7 +48,6 @@ public class StudentController {
 
 	@GetMapping("/editStudent/{id}")
 	public String editStudent(@PathVariable("id") int id, Model model) {
-		studentdoa.getStudentById(id);
 		Student student = studentdoa.getStudentById(id);
 		model.addAttribute("student", student);
 		return "editStudent";
